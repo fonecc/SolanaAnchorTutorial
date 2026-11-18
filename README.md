@@ -29,6 +29,11 @@
 - 独立开发 Launchpad、Escrow、Voting 等项目
 - 阅读 Jupiter、Pump.fun、Drift 等项目源码
 
+## 配套资源
+
+- [Solana Anchor 课程目录](https://fone.cc/guides/solana-anchor/?utm_source=github&utm_medium=referral&utm_campaign=solana_tutorial_resources_20261118&utm_content=readme_zh)：按顺序查看 15 节主课与 9 个专题，结合下方仓库示例练习。
+- [Solana 公开地址查询](https://sol.fone.cc/en/wallet-management/?utm_source=github&utm_medium=referral&utm_campaign=solana_tutorial_resources_20261118&utm_content=readme_zh)：跑完示例后，选对 Devnet 或 Mainnet，再粘贴公开地址查看 SOL 余额和代币账户。只查询时无需连接钱包。
+
 ## 目录结构
 
 ```

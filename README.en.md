@@ -29,6 +29,11 @@ By the end of this tutorial you will be able to:
 - Ship projects such as Launchpad, Escrow, and Voting
 - Read source code of projects like Jupiter, Pump.fun, and Drift
 
+## Companion resources
+
+- [Solana Anchor course index](https://fone.cc/guides/solana-anchor/?utm_source=github&utm_medium=referral&utm_campaign=solana_tutorial_resources_20261118&utm_content=readme_en) lists 15 core lessons and 9 companion topics to follow alongside the examples in this repository.
+- [Look up a public Solana address](https://sol.fone.cc/en/wallet-management/?utm_source=github&utm_medium=referral&utm_campaign=solana_tutorial_resources_20261118&utm_content=readme_en) to check the SOL balance and token accounts after running an example. Select Devnet or Mainnet to match the example. A read-only lookup requires only a public address.
+
 ## Directory Structure
 
 ```
