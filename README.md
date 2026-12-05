@@ -1,6 +1,6 @@
 # EVM 开发者转型 Solana Anchor 实战教程
 
-> **Languages:** 简体中文 | [English](README.en.md)
+> **Languages:** 简体中文 | [English](README.en.md) · 📖 **在线阅读：** [fone.cc/guides/solana-anchor](https://fone.cc/guides/solana-anchor/?utm_source=github&utm_medium=referral&utm_campaign=solana_tutorial_resources_20261118&utm_content=readme_top)
 
 > 从 Solidity 到 Anchor，从 ERC20 到 SPL Token，从 Uniswap 到 Solana DeFi
 >
