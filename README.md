@@ -1,8 +1,8 @@
 # Solana Anchor Tutorial for EVM Developers
 
-![Anchor 0.31.1](https://img.shields.io/badge/Anchor-0.31.1-blue) ![Solana](https://img.shields.io/badge/Solana-Agave-purple) ![27 Lessons](https://img.shields.io/badge/Lessons-27-green) ![License: Not specified](https://img.shields.io/badge/License-Not%20specified-lightgrey)
+![Anchor 0.31.1](https://img.shields.io/badge/Anchor-0.31.1-blue) ![Solana](https://img.shields.io/badge/Solana-Agave-purple) ![27 Lessons](https://img.shields.io/badge/Lessons-27-green) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
-> **Languages:** [简体中文](README.zh-CN.md) | English
+> **Languages:** [简体中文](README.zh-CN.md) | English · 📖 **Online Guide:** [fone.cc/guides/solana-anchor](https://fone.cc/guides/solana-anchor/?utm_source=github&utm_medium=referral&utm_campaign=solana_tutorial_resources_20261118&utm_content=readme_en_top)
 >
 > From Solidity to Anchor, from ERC-20 to SPL Token, from Uniswap to Solana DeFi.
 >
